@@ -15,9 +15,12 @@ I listed these changes as either major or minor depending on how big of a change
 - Removed the weapon and updated scripts as necessary so there would be no broken code referencing the weapon, and removed the Switch Scene button since its functionality isn't being used
 
 ### Major changes:
-- Health, healing, and damage have been overhauled: Replaced health (HP) with wind speeds (mph), heals (health pack) and damaging obstacles (spikes) are now invisible and spawn randomly in locations where the water is warmer (heals) or colder (damaging). Spikes have also been made into a prefab. The health pack script has also been updated to remove maximum HP so there is no longer a limit, and the spawn rate of health packs and spikes has been increased to make it more likely the player runs into them. Lastly, the areas of the map that are land cause significant damage to the storm.
-  - Update: Changed my mind and got rid of spikes. Instead, the player has a random chance to take damage when they are in a zone of the map I designated as the cold area
-- The storm's sprite spins faster or slower depending on the wind speeds stat, and a new UI element was added saying what category the storm would be classified as based on your current speed stat. The player's movement speed is also increased alongside their health/wind speed.
+- Health, healing, and damage have been overhauled:
+  - Health (HP) has been replaced with wind speeds (mph). Health packs are invisible and spawn randomly along lines of latitude where the waters are warm, spaning from the Gulf of Mexico to the west coast of Africa. Max health has been removed so there is no limit.
+  - For damage, I was going to make spikes into a prefab that spawns randomly like health packs, but decided to implement two different methods of damage instead.
+    - The player takes damage in cold northern waters by automatically having a chance to lose some health whenever they are in a certain range of X and Y position values.
+    - The player takes damage when their storm moves over land because I converted Enemy squares into Land squares with a new Land tag to detect collision.
+- The storm's sprite spins faster or slower depending on the wind speeds stat, and a new UI element was added saying what category the storm would be classified as based on your current speed stat. The color of the player's sprite & the color of the new UI element are also updated to reflect how fast the player's winds are
 
 ## What's the biggest challenge you have so far?
 
@@ -29,4 +32,7 @@ Honestly, I probably will. It's rare for me to go back to school projects after 
 
 Back in 2017, long before I started school at UCF, I made a 2D game on Roblox called "Atlantic Hurricane Simulator" because I was passionately interested in meteorology, and I'm happy to say that game went on to get roughly 8 million plays and even has a small but enthusiastic fanbase that always asks me to keep adding onto it. But after years of using Roblox, I decided it's about time I learn how to use a "real" game engine like Unity, and that's why I'm here at UCF.
 
-The submission I made for this project is very simple and not really anything like my old game. In that game, you don't play as hurricanes, but instead observe them and affect them by directly influencing the environment. It would be very fun to try to develop this project into a full remake of it. I hope that one day, hopefully by the time I graduate, I will feel comfortable enough working in Unity that I can recreate my old projects and maybe even publish a game.
+The submission I made for this project is very simple and not really anything like my old game. In that game, you don't play as hurricanes, but instead observe them and affect them by directly influencing the environment. It would be very fun to try to develop this project into a full remake of it. I hope that one day, hopefully by the time I graduate, I will feel comfortable enough working in Unity that I can recreate my old projects and maybe even publish a game one day.
+
+## Video
+https://www.youtube.com/watch?v=pNgKq3tusMk
