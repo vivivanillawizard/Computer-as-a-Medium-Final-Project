@@ -11,12 +11,12 @@ I listed these changes as either major or minor depending on how big of a change
 ### Minor changes:
 - Added a background image of the Atlantic ocean
 - Replaced the character with a hurricane
-- Scripted the hurricane image to rotate (To make this work, I also added a new sprite object inside the player and removed the sprite from the player)
+- Scripted the hurricane image to rotate (To make this work, I also added a new sprite object inside the player and removed the sprite image from the normal player object)
 - Removed the weapon and updated scripts as necessary so there would be no broken code referencing the weapon
 
 ### Major changes:
-- Health, healing, and damage have been overhauled: Replaced health (HP) with wind speeds (mph), heals (health pack) and damaging obstacles (spikes) are now invisible and spawn randomly in locations where the water is warmer (heals) or colder (damaging). The health pack script has also been updated to remove maximum HP so there is no longer a limit. Lastly, the areas of the map that are land cause significant damage to the storm.
-- The storm's sprite spins faster or slower depending on the wind speeds stat, and a new UI element was added saying what category the storm would be classified as based on your current speed stat
+- Health, healing, and damage have been overhauled: Replaced health (HP) with wind speeds (mph), heals (health pack) and damaging obstacles (spikes) are now invisible and spawn randomly in locations where the water is warmer (heals) or colder (damaging). Spikes have also been made into a prefab. The health pack script has also been updated to remove maximum HP so there is no longer a limit, and the spawn rate of health packs and spikes has been increased to make it more likely the player runs into them. Lastly, the areas of the map that are land cause significant damage to the storm.
+- The storm's sprite spins faster or slower depending on the wind speeds stat, and a new UI element was added saying what category the storm would be classified as based on your current speed stat. The player's movement speed is also increased alongside their health/wind speed.
 
 ## What's the biggest challenge you have so far?
 
@@ -25,5 +25,7 @@ The most challenging changes were making the storm spin since I had to look up h
 ## Will you continue working on this assignment? If yes, what might be some changes you will add later?
 
 Honestly, I probably will. It's rare for me to go back to school projects after they're done, but I intentionally made this project one that I'll want to keep working on so I can get the most out of my time at UCF.
+
 Back in 2017, long before I started school at UCF, I made a 2D game on Roblox called "Atlantic Hurricane Simulator" because I was passionately interested in meteorology, and I'm happy to say that game went on to get roughly 8 million plays and even has a small but enthusiastic fanbase that always asks me to keep adding onto it. But after years of using Roblox, I decided it's about time I learn how to use a "real" game engine like Unity, and that's why I'm here at UCF.
-The submission I made for this project is very simple and not really anything like my old game, but I hope that one day, hopefully by the time I graduate, I will feel comfortable enough working in Unity that I can fully remake my old projects and maybe even publish a game.
+
+The submission I made for this project is very simple and not really anything like my old game (in my Roblox game you observe hurricanes, but do not play as them), but I hope that one day, hopefully by the time I graduate, I will feel comfortable enough working in Unity that I can fully remake my old projects and maybe even publish a game.
