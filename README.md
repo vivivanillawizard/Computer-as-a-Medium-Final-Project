@@ -16,7 +16,7 @@ I listed these changes as either major or minor depending on how big of a change
 
 ### Major changes:
 - Health, healing, and damage have been overhauled: Replaced health (HP) with wind speeds (mph), heals (health pack) and damaging obstacles (spikes) are now invisible and spawn randomly in locations where the water is warmer (heals) or colder (damaging). Spikes have also been made into a prefab. The health pack script has also been updated to remove maximum HP so there is no longer a limit, and the spawn rate of health packs and spikes has been increased to make it more likely the player runs into them. Lastly, the areas of the map that are land cause significant damage to the storm.
--- Update: Changed my mind and got rid of spikes. Instead, the player has a random chance to take damage when they are in a zone of the map I designated as the cold area
+	- Update: Changed my mind and got rid of spikes. Instead, the player has a random chance to take damage when they are in a zone of the map I designated as the cold area
 - The storm's sprite spins faster or slower depending on the wind speeds stat, and a new UI element was added saying what category the storm would be classified as based on your current speed stat. The player's movement speed is also increased alongside their health/wind speed.
 
 ## What's the biggest challenge you have so far?
